@@ -1,0 +1,13 @@
+Model,Input Tokens,Output Tokens,Total Tokens,Reasoning Tokens,Latency (s),Words
+poolside/laguna-m.1:free,39,300,339,300,47.72,243
+nvidia/nemotron-3-super-120b-a12b:free,41,300,341,49,33.36,157
+nvidia/nemotron-3-ultra-550b-a55b:free,41,300,341,44,129.81,178
+openai/gpt-oss-120b:free,92,1133,1225,7,38.72,728
+z-ai/glm-4.5-air:free,30,300,330,299,17.37,224
+poolside/laguna-xs.2:free,76,300,376,106,2.44,131
+openai/gpt-oss-20b:free,92,925,1017,18,24.5,623
+nvidia/nemotron-3-nano-30b-a3b:free,41,300,341,36,2.1,145
+google/gemma-4-31b-it:free,40,576,616,0,19.35,391
+moonshotai/kimi-k2.6:free,33,946,979,436,8.71,374
+nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,41,300,341,79,1.48,143
+nvidia/nemotron-nano-12b-v2-vl:free,40,300,340,0,7.38,201
